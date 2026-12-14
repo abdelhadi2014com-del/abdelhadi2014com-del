@@ -13,7 +13,9 @@ Building privacy-preserving, local-first software systems and autonomous AI agen
 
 #### 2. SIRAJ — Browser-to-Local OS AI Agent Bridge
 - **Architecture:** Custom Chrome extension and local **MCP (Model Context Protocol)** orchestration daemon bridging web-based AI interfaces with local filesystem, terminal, and document tooling across Linux and Windows.
-- **Capabilities:** Multi-agent coordination (`SIRAJ Council`), deterministic tool execution, and long-running automated software engineering workflows (3,250+ tracked local actions at 97.36% confirmed success rate).
+- **Capabilities:** Multi-agent coordination (`SIRAJ Council`), deterministic tool execution, and long-running automated software engineering workflows (3,252 tracked local actions at 97.36% confirmed success rate).
+
+![SIRAJ Local MCP Orchestration Bridge](assets/siraj-dashboard.png)
 
 ---
 
